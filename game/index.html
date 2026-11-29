@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — the bedtime puzzle that dims you to sleep</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="lullock" width="960" height="720" aria-label="Lullock: a slow rotating puzzle of a sleeping fox under a crescent moon"></canvas>
+  <div id="hint" role="status">
+    <span id="hint-text">Drag a ring slowly, or use ← → to turn the glowing ring · 1 2 3 to choose a ring</span>
+  </div>
+  <button id="begin" type="button">Begin the wind-down</button>
+  <button id="again" type="button" hidden>Begin again, softly</button>
+  <noscript><p class="noscript">Lullock needs JavaScript to turn its rings.</p></noscript>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+/* Lullock — a calm, low-contrast bedtime palette. Nothing here flashes or moves fast. */
+:root {
+  --night: #1c2138;
+  --night-deep: #141829;
+  --ink-soft: #d9d6e8;
+  --ink-faint: #9a97b3;
+  --moon-gold: #f2dfa8;
+  --ring-glow: #c9b8ff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--night-deep);
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--ink-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+#stage {
+  position: relative;
+  width: min(96vw, 960px);
+  aspect-ratio: 4 / 3;
+}
+
+#lullock {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 18px;
+  background: var(--night);
+  touch-action: none;
+  cursor: grab;
+  outline: none;
+}
+
+#lullock:active { cursor: grabbing; }
+
+#hint {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 14px;
+  text-align: center;
+  font-size: clamp(13px, 1.6vw, 16px);
+  letter-spacing: 0.02em;
+  color: var(--ink-faint);
+  pointer-events: none;
+  text-shadow: 0 1px 6px rgba(10, 10, 25, 0.8);
+}
+
+#begin, #again {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 52px;
+  font-family: inherit;
+  font-size: 17px;
+  letter-spacing: 0.04em;
+  color: var(--night-deep);
+  background: var(--moon-gold);
+  border: none;
+  border-radius: 999px;
+  padding: 12px 26px;
+  cursor: pointer;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+}
+
+#begin:hover, #again:hover { filter: brightness(1.06); }
+#begin:focus-visible, #again:focus-visible { outline: 2px solid var(--ring-glow); outline-offset: 3px; }
+
+.noscript {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 46%;
+  text-align: center;
+  color: var(--ink-soft);
+}
